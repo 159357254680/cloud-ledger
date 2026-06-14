@@ -1,0 +1,20 @@
+{
+  "name": "cloud-ledger-server",
+  "version": "1.0.0",
+  "description": "轻记账 - 云计算期末大作业后端",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "ml-regression": "^6.3.0",
+    "mysql2": "^3.14.1"
+  }
+}
